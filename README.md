@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Aaron (`majonecodex`) 👋
 
-<!--
-**majonecodex/majonecodex** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineering student & developer based in **Penang, Malaysia**. I build full-stack web applications, offline-first utilities, and interactive browser experiments.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack
+
+- **Languages:** C#, PHP, Python, JavaScript / TypeScript, Java, SQL
+- **Web & App:** ASP.NET Core MVC, Laravel, Svelte, Flutter, HTML/CSS
+- **Databases & Infra:** PostgreSQL, MySQL, MS SQL Server, Docker, Linux (Debian / Arch)
+
+---
+
+### 📌 Featured Projects
+
+- **[tube-rhythm](https://github.com/majonecodex/tube-rhythm)** — Browser-based rhythm game experience deployed on Vercel.
+- **[kana-local-ai-vtuber](https://github.com/majonecodex/kana-local-ai-vtuber)** — Zero-backend, client-side local AI VTuber engine with Web Speech API voice synthesis and Canvas VFX.
+- **[astra-headpat-simulator](https://github.com/majonecodex/astra-headpat-simulator)** — Interactive web-based VTuber stream simulator built with HTML, CSS, and JavaScript.
+- **Offline Transit & Mapping Tools** — Lightweight offline map and local bus route navigation built with Svelte and PMTiles.
